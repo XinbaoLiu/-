@@ -1,0 +1,5 @@
+{
+  "name": "WanderPlan AI",
+  "description": "An intelligent, aesthetically pleasing travel itinerary planner powered by Google Gemini.",
+  "requestFramePermissions": []
+}
